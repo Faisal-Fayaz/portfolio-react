@@ -10,7 +10,7 @@ import ProjectGrid from './components/ProjectGrid';
 import OpenSource from './components/OpenSource';
 import Skills from './components/Skills';
 import AboutTerminal from './components/AboutTerminal';
-import ContactForm from './components/ContactForm';
+import Contact from './components/Contact';
 import Modal from './components/Modal';
 import Toast from './components/Toast';
 import CursorCompanion from './components/CursorCompanion';
@@ -29,7 +29,6 @@ export default function App() {
     meetBuddy,
     useFilter,
     markThemeToggle,
-    markContactSent,
     markSurge,
   } = useScore();
 
@@ -87,7 +86,7 @@ export default function App() {
         <OpenSource />
         <Skills />
         <AboutTerminal />
-        <ContactForm onSuccess={markContactSent} showToast={showToast} />
+        <Contact showToast={showToast} />
         <footer>
           Built with curiosity · stats synced from{' '}
           <a href={githubStats.profileUrl} target="_blank" rel="noopener noreferrer">
