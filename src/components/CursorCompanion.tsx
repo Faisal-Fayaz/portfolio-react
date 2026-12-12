@@ -105,7 +105,7 @@ export default function CursorCompanion({
           name.toLowerCase().replace(/\s+/g, '-');
         return { kind: 'card', projectId: id, projectName: name };
       }
-      if (el.closest('#contact, .contact-form, .contact-box')) return { kind: 'contact' };
+      if (el.closest('#contact')) return { kind: 'contact' };
       if (el.closest('.theme-toggle')) return { kind: 'theme' };
       if (el.closest('.filter-btn')) return { kind: 'filter' };
       if (el.closest('.skill')) return { kind: 'skill' };

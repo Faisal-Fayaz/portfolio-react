@@ -5,7 +5,6 @@ export type AchievementId =
   | 'deep_diver'
   | 'filter_master'
   | 'theme_hopper'
-  | 'messenger'
   | 'surge'
   | 'buddy'
   | 'scout';
@@ -41,12 +40,6 @@ export const ACHIEVEMENTS: Record<AchievementId, Achievement> = {
     title: 'Theme Hopper',
     description: 'Switched between light and dark mode',
     points: 40,
-  },
-  messenger: {
-    id: 'messenger',
-    title: 'Messenger',
-    description: 'Sent a contact message',
-    points: 150,
   },
   surge: {
     id: 'surge',
@@ -84,10 +77,13 @@ function loadState(): ScoreState {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (raw) {
-      const parsed = JSON.parse(raw) as Partial<ScoreState>;
+      const parsed = JSON.parse(raw) as Partial<Omit<ScoreState, 'unlocked'>> & {
+        unlocked?: (AchievementId | 'messenger')[];
+      };
       return {
         score: parsed.score ?? 0,
-        unlocked: parsed.unlocked ?? [],
+        // Retire the simulated-send badge without taking back previously earned XP.
+        unlocked: (parsed.unlocked ?? []).filter((id) => id !== 'messenger'),
         viewedProjects: parsed.viewedProjects ?? [],
         filtersUsed: parsed.filtersUsed ?? [],
         themeToggled: parsed.themeToggled ?? false,
@@ -226,10 +222,6 @@ export function useScore() {
     });
   }, [unlock]);
 
-  const markContactSent = useCallback(() => {
-    unlock('messenger');
-  }, [unlock]);
-
   const markSurge = useCallback(() => {
     unlock('surge');
   }, [unlock]);
@@ -246,7 +238,6 @@ export function useScore() {
     meetBuddy,
     useFilter,
     markThemeToggle,
-    markContactSent,
     markSurge,
   };
 }
