@@ -1,0 +1,4308 @@
+{
+  "owner": "Faisal-Fayaz",
+  "syncedAt": "2026-12-20",
+  "syncedAtIso": "2026-12-20T07:08:47.620Z",
+  "dataPolicy": "public-only",
+  "profile": {
+    "login": "Faisal-Fayaz",
+    "name": "Faisal Fayaz",
+    "bio": "Teaching machines to grade, guide, and (occasionally) recognize digits.",
+    "websiteUrl": "https://faisal-fayaz-portfolio.vercel.app/",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/119831413?u=a8c8cb29fdaa46c2f01f254e8f57fd55cecba7a8&v=4",
+    "createdAt": "2022-12-05",
+    "followers": 11,
+    "following": 7,
+    "profileUrl": "https://github.com/Faisal-Fayaz"
+  },
+  "repos": [
+    {
+      "name": "blackbox",
+      "url": "https://github.com/Faisal-Fayaz/blackbox",
+      "homepageUrl": null,
+      "description": "Flight recorder and counterfactual replay harness for AI agents: record MCP calls, LLM traffic, and workspace mutations into tamper-evident cassettes, fork live, audit taint lineage, and gate CI.",
+      "stars": 0,
+      "forks": 0,
+      "commits": 18,
+      "diskUsageKb": 487,
+      "createdAt": "2026-12-19",
+      "pushedAt": "2026-12-20",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 482849
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 3450
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "debugging",
+        "flight-recorder",
+        "llm",
+        "mcp",
+        "prompt-injection",
+        "replay",
+        "security",
+        "tooldrift",
+        "toolwall"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "Faisal-Fayaz",
+      "url": "https://github.com/Faisal-Fayaz/Faisal-Fayaz",
+      "homepageUrl": null,
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "commits": 25,
+      "diskUsageKb": 41,
+      "createdAt": "2026-08-16",
+      "pushedAt": "2026-12-20",
+      "primaryLanguage": null,
+      "languages": [],
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "toolwall",
+      "url": "https://github.com/Faisal-Fayaz/toolwall",
+      "homepageUrl": "https://www.npmjs.com/package/@faisalfayaz/toolwall",
+      "description": "Policy firewall for AI agent tool calls: argument-level gating, replayable policy, and credential brokering for MCP servers and agent hooks",
+      "stars": 0,
+      "forks": 0,
+      "commits": 15,
+      "diskUsageKb": 388,
+      "createdAt": "2026-10-11",
+      "pushedAt": "2026-12-19",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 254667
+        },
+        {
+          "name": "Open Policy Agent",
+          "color": "#7d9199",
+          "bytes": 9840
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 9184
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 4947
+        }
+      ],
+      "topics": [
+        "ai-agent",
+        "guardrails",
+        "mcp",
+        "opa",
+        "policy",
+        "rego",
+        "security",
+        "developer-tools",
+        "nodejs",
+        "npm"
+      ],
+      "license": null
+    },
+    {
+      "name": "tooldrift",
+      "url": "https://github.com/Faisal-Fayaz/tooldrift",
+      "homepageUrl": null,
+      "description": "Semantic drift reports for MCP tool surfaces: snapshot two versions of a server's tools/list and see what changed — and why it matters.",
+      "stars": 0,
+      "forks": 0,
+      "commits": 15,
+      "diskUsageKb": 483,
+      "createdAt": "2026-12-16",
+      "pushedAt": "2026-12-19",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 290494
+        }
+      ],
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "canary",
+      "url": "https://github.com/Faisal-Fayaz/canary",
+      "homepageUrl": null,
+      "description": "Scan an MCP server before your agent trusts it: static rules, sandboxed behavioural probes, a lockfile for the tool surface, and a toolwall policy handoff.",
+      "stars": 0,
+      "forks": 0,
+      "commits": 12,
+      "diskUsageKb": 167,
+      "createdAt": "2026-12-16",
+      "pushedAt": "2026-12-19",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 160661
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 88881
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 16395
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 12543
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 9325
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "bytes": 580
+        }
+      ],
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "quantprobe",
+      "url": "https://github.com/Faisal-Fayaz/quantprobe",
+      "homepageUrl": "https://faisal-fayaz.github.io/quantprobe/",
+      "description": "Mechanistic quantization fault localization, floor-aware multi-tier optimizer, and recipe exporter for LLMs",
+      "stars": 0,
+      "forks": 0,
+      "commits": 10,
+      "diskUsageKb": 694,
+      "createdAt": "2026-12-14",
+      "pushedAt": "2026-12-16",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 383181
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 5668
+        }
+      ],
+      "topics": [
+        "awq",
+        "llamacpp",
+        "llm",
+        "mixed-precision",
+        "pytorch",
+        "quantization"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "portfolio-react",
+      "url": "https://github.com/Faisal-Fayaz/portfolio-react",
+      "homepageUrl": "https://faisal-fayaz-portfolio.vercel.app/",
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "commits": 27,
+      "diskUsageKb": 155,
+      "createdAt": "2026-08-11",
+      "pushedAt": "2026-12-12",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 68789
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 26782
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 867
+        }
+      ],
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "sidekick",
+      "url": "https://github.com/Faisal-Fayaz/sidekick",
+      "homepageUrl": "https://faisal-fayaz.github.io/sidekick/",
+      "description": "Sidekick - local-first terminal companion agent ",
+      "stars": 7,
+      "forks": 3,
+      "commits": 844,
+      "diskUsageKb": 4786,
+      "createdAt": "2026-09-19",
+      "pushedAt": "2026-12-06",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 2418208
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 102966
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 14739
+        },
+        {
+          "name": "Makefile",
+          "color": "#427819",
+          "bytes": 2944
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 1467
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 1251
+        }
+      ],
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "Leaf-Scan",
+      "url": "https://github.com/Faisal-Fayaz/Leaf-Scan",
+      "homepageUrl": null,
+      "description": "LeafScan is an offline React Native/Expo app for crop disease and insect-image triage. Camera frames and gallery images are processed on-device with TensorFlow Lite models.",
+      "stars": 0,
+      "forks": 0,
+      "commits": 12,
+      "diskUsageKb": 6650,
+      "createdAt": "2026-08-10",
+      "pushedAt": "2026-10-18",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 136191
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 709
+        }
+      ],
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "sh-agent",
+      "url": "https://github.com/Faisal-Fayaz/sh-agent",
+      "homepageUrl": null,
+      "description": "Gesture-friendly terminal agent. Gives a phone a real shell on your machine over Tailscale.",
+      "stars": 0,
+      "forks": 0,
+      "commits": 40,
+      "diskUsageKb": 427,
+      "createdAt": "2026-10-14",
+      "pushedAt": "2026-10-16",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 210005
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 8905
+        },
+        {
+          "name": "PowerShell",
+          "color": "#012456",
+          "bytes": 6644
+        }
+      ],
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "sh-app",
+      "url": "https://github.com/Faisal-Fayaz/sh-app",
+      "homepageUrl": null,
+      "description": "Expo client for sh-agent: terminal, gestures and command palette on your phone.",
+      "stars": 0,
+      "forks": 0,
+      "commits": 35,
+      "diskUsageKb": 833,
+      "createdAt": "2026-10-14",
+      "pushedAt": "2026-10-16",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 180459
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 3504
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 2219
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 1726
+        }
+      ],
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "genesis",
+      "url": "https://github.com/Faisal-Fayaz/genesis",
+      "homepageUrl": null,
+      "description": "Deterministic procedural wallpapers, live and still. Every image is a git-able JSON recipe.",
+      "stars": 0,
+      "forks": 0,
+      "commits": 22,
+      "diskUsageKb": 3001,
+      "createdAt": "2026-10-11",
+      "pushedAt": "2026-10-11",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 694085
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 12601
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 5183
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 2683
+        }
+      ],
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "thockboard",
+      "url": "https://github.com/Faisal-Fayaz/thockboard",
+      "homepageUrl": null,
+      "description": "Mechanical keyboard sounds for any keyboard, system-wide",
+      "stars": 0,
+      "forks": 0,
+      "commits": 5,
+      "diskUsageKb": 396,
+      "createdAt": "2026-10-03",
+      "pushedAt": "2026-10-03",
+      "primaryLanguage": {
+        "name": "Rust",
+        "color": "#dea584"
+      },
+      "languages": [
+        {
+          "name": "Rust",
+          "color": "#dea584",
+          "bytes": 139871
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 13209
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 9304
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 1744
+        }
+      ],
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "physics-lab",
+      "url": "https://github.com/Faisal-Fayaz/physics-lab",
+      "homepageUrl": null,
+      "description": "C++ SFML physics teaching lab: 17 scenes, 24 guided lessons, quiz, live instruments",
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "diskUsageKb": 250,
+      "createdAt": "2026-09-19",
+      "pushedAt": "2026-09-19",
+      "primaryLanguage": {
+        "name": "C++",
+        "color": "#f34b7d"
+      },
+      "languages": [
+        {
+          "name": "C++",
+          "color": "#f34b7d",
+          "bytes": 244686
+        },
+        {
+          "name": "CMake",
+          "color": "#DA3434",
+          "bytes": 1232
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 1114
+        }
+      ],
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "sky-duel",
+      "url": "https://github.com/Faisal-Fayaz/sky-duel",
+      "homepageUrl": null,
+      "description": "Sky Duel - Multiplayer aerial combat game with client (Vite/TypeScript) and Colyseus server",
+      "stars": 0,
+      "forks": 0,
+      "commits": 4,
+      "diskUsageKb": 57,
+      "createdAt": "2026-08-06",
+      "pushedAt": "2026-09-17",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 112683
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 681
+        }
+      ],
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "wild-roads",
+      "url": "https://github.com/Faisal-Fayaz/wild-roads",
+      "homepageUrl": "https://wild-roads.vercel.app",
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "commits": 69,
+      "diskUsageKb": 10852,
+      "createdAt": "2026-07-09",
+      "pushedAt": "2026-08-28",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 608805
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 71139
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 25873
+        }
+      ],
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "llama-autotune",
+      "url": "https://github.com/Faisal-Fayaz/llama-autotune",
+      "homepageUrl": null,
+      "description": "C++17 llama.cpp hardware auto-tuner with a live Dear ImGui dashboard",
+      "stars": 2,
+      "forks": 0,
+      "commits": 1,
+      "diskUsageKb": 808,
+      "createdAt": "2026-08-28",
+      "pushedAt": "2026-08-28",
+      "primaryLanguage": {
+        "name": "C++",
+        "color": "#f34b7d"
+      },
+      "languages": [
+        {
+          "name": "C++",
+          "color": "#f34b7d",
+          "bytes": 88019
+        },
+        {
+          "name": "CMake",
+          "color": "#DA3434",
+          "bytes": 5091
+        }
+      ],
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "codebase-xray",
+      "url": "https://github.com/Faisal-Fayaz/codebase-xray",
+      "homepageUrl": null,
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "diskUsageKb": 70,
+      "createdAt": "2026-08-20",
+      "pushedAt": "2026-08-20",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 45767
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 37278
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 22817
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 3080
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 314
+        }
+      ],
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "autoapply",
+      "url": "https://github.com/Faisal-Fayaz/autoapply",
+      "homepageUrl": null,
+      "description": "Chrome extension that autofills job applications on Greenhouse, Lever, Workday & LinkedIn using semantic field matching — with accuracy tracking and resume variant intelligence.",
+      "stars": 0,
+      "forks": 0,
+      "commits": 5,
+      "diskUsageKb": 10,
+      "createdAt": "2026-08-16",
+      "pushedAt": "2026-08-18",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 2043
+        }
+      ],
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "repropack-cli",
+      "url": "https://github.com/Faisal-Fayaz/repropack-cli",
+      "homepageUrl": null,
+      "description": "Turn failing commands into redacted, ready-to-review reproduction reports",
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "diskUsageKb": 38,
+      "createdAt": "2026-08-14",
+      "pushedAt": "2026-08-14",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 41757
+        }
+      ],
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "IONSTORM",
+      "url": "https://github.com/Faisal-Fayaz/IONSTORM",
+      "homepageUrl": "https://ionstorm.vercel.app",
+      "description": "",
+      "stars": 3,
+      "forks": 0,
+      "commits": 39,
+      "diskUsageKb": 1502,
+      "createdAt": "2026-08-04",
+      "pushedAt": "2026-08-10",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 303301
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 83900
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 23351
+        }
+      ],
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "system-design-simulator",
+      "url": "https://github.com/Faisal-Fayaz/system-design-simulator",
+      "homepageUrl": "https://system-design-simulator-flax.vercel.app",
+      "description": "Immersive 3D System Design Simulator — flight simulator for distributed systems. Build, wire, stress-test and scale architectures in real-time with live metrics.",
+      "stars": 0,
+      "forks": 0,
+      "commits": 51,
+      "diskUsageKb": 75,
+      "createdAt": "2026-08-07",
+      "pushedAt": "2026-08-08",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 90006
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 1105
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 1000
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 750
+        }
+      ],
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "ecomind",
+      "url": "https://github.com/Faisal-Fayaz/ecomind",
+      "homepageUrl": null,
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "commits": 12,
+      "diskUsageKb": 126,
+      "createdAt": "2026-07-23",
+      "pushedAt": "2026-07-31",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 31925
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 26755
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 16193
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 775
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 591
+        }
+      ],
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "signal-speech-to-text",
+      "url": "https://github.com/Faisal-Fayaz/signal-speech-to-text",
+      "homepageUrl": "https://signal-speech-to-text.vercel.app",
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "commits": 14,
+      "diskUsageKb": 89,
+      "createdAt": "2026-07-07",
+      "pushedAt": "2026-07-09",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 18109
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 13672
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 6875
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "bytes": 1363
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 621
+        }
+      ],
+      "topics": [],
+      "license": null
+    }
+  ],
+  "repoStats": {
+    "publicTotal": 47,
+    "ownedCount": 24,
+    "forkCount": 23,
+    "archivedCount": 0,
+    "totalStars": 12,
+    "totalForks": 3,
+    "totalCommitsOnDefaultBranches": 1279,
+    "totalCodeBytes": 7732391,
+    "languages": [
+      {
+        "name": "Python",
+        "color": "#3572A5",
+        "bytes": 3870500,
+        "repos": 5,
+        "commits": 921,
+        "share": 0.5005566842132013
+      },
+      {
+        "name": "TypeScript",
+        "color": "#3178c6",
+        "bytes": 1847885,
+        "repos": 11,
+        "commits": 240,
+        "share": 0.2389797670604086
+      },
+      {
+        "name": "JavaScript",
+        "color": "#f1e05a",
+        "bytes": 1159776,
+        "repos": 4,
+        "commits": 86,
+        "share": 0.14998931119753256
+      },
+      {
+        "name": "C++",
+        "color": "#f34b7d",
+        "bytes": 332705,
+        "repos": 2,
+        "commits": 2,
+        "share": 0.043027441317957146
+      },
+      {
+        "name": "CSS",
+        "color": "#663399",
+        "bytes": 250627,
+        "repos": 0,
+        "commits": 0,
+        "share": 0.03241261338181165
+      },
+      {
+        "name": "Rust",
+        "color": "#dea584",
+        "bytes": 139871,
+        "repos": 1,
+        "commits": 5,
+        "share": 0.018088971444925637
+      },
+      {
+        "name": "HTML",
+        "color": "#e34c26",
+        "bytes": 79013,
+        "repos": 0,
+        "commits": 0,
+        "share": 0.010218443428429836
+      },
+      {
+        "name": "Shell",
+        "color": "#89e051",
+        "bytes": 24320,
+        "repos": 0,
+        "commits": 0,
+        "share": 0.0031452108409934262
+      },
+      {
+        "name": "Open Policy Agent",
+        "color": "#7d9199",
+        "bytes": 9840,
+        "repos": 0,
+        "commits": 0,
+        "share": 0.0012725688600072086
+      },
+      {
+        "name": "PowerShell",
+        "color": "#012456",
+        "bytes": 6644,
+        "repos": 0,
+        "commits": 0,
+        "share": 0.0008592426327121844
+      },
+      {
+        "name": "CMake",
+        "color": "#DA3434",
+        "bytes": 6323,
+        "repos": 0,
+        "commits": 0,
+        "share": 0.0008177289534375589
+      },
+      {
+        "name": "Makefile",
+        "color": "#427819",
+        "bytes": 2944,
+        "repos": 0,
+        "commits": 0,
+        "share": 0.0003807360491728884
+      },
+      {
+        "name": "Dockerfile",
+        "color": "#384d54",
+        "bytes": 1943,
+        "repos": 0,
+        "commits": 0,
+        "share": 0.00025128061940996
+      }
+    ],
+    "pinnedNames": [
+      "Faisal-Fayaz/sidekick",
+      "MakazhanAlpamys/Soup",
+      "Faisal-Fayaz/llama-autotune",
+      "Faisal-Fayaz/IONSTORM"
+    ]
+  },
+  "activityBreakdown": {
+    "commits": 932,
+    "pullRequests": 312,
+    "issues": 222,
+    "reviews": 3,
+    "createdRepos": 46,
+    "totalPublicScoped": 1515,
+    "contributionYears": [
+      2026,
+      2025,
+      2024,
+      2023,
+      2022
+    ],
+    "commitLeaders": [
+      {
+        "repo": "Faisal-Fayaz/sidekick",
+        "commits": 457,
+        "isUpstream": false,
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 7
+      },
+      {
+        "repo": "Faisal-Fayaz/wild-roads",
+        "commits": 68,
+        "isUpstream": false,
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/system-design-simulator",
+        "commits": 50,
+        "isUpstream": false,
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/sh-agent",
+        "commits": 40,
+        "isUpstream": false,
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/IONSTORM",
+        "commits": 39,
+        "isUpstream": false,
+        "language": "JavaScript",
+        "languageColor": "#f1e05a",
+        "stars": 3
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "commits": 37,
+        "isUpstream": true,
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 11298
+      },
+      {
+        "repo": "Faisal-Fayaz/sh-app",
+        "commits": 35,
+        "isUpstream": false,
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/portfolio-react",
+        "commits": 24,
+        "isUpstream": false,
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/Faisal-Fayaz",
+        "commits": 23,
+        "isUpstream": false,
+        "language": null,
+        "languageColor": null,
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/quantprobe",
+        "commits": 18,
+        "isUpstream": false,
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/genesis",
+        "commits": 18,
+        "isUpstream": false,
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/blackbox",
+        "commits": 18,
+        "isUpstream": false,
+        "language": "JavaScript",
+        "languageColor": "#f1e05a",
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/tooldrift",
+        "commits": 15,
+        "isUpstream": false,
+        "language": "JavaScript",
+        "languageColor": "#f1e05a",
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/toolwall",
+        "commits": 14,
+        "isUpstream": false,
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/ecomind",
+        "commits": 12,
+        "isUpstream": false,
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/signal-speech-to-text",
+        "commits": 12,
+        "isUpstream": false,
+        "language": "JavaScript",
+        "languageColor": "#f1e05a",
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/Leaf-Scan",
+        "commits": 12,
+        "isUpstream": false,
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/canary",
+        "commits": 12,
+        "isUpstream": false,
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/thockboard",
+        "commits": 5,
+        "isUpstream": false,
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/autoapply",
+        "commits": 5,
+        "isUpstream": false,
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/sky-duel",
+        "commits": 4,
+        "isUpstream": false,
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "stars": 0
+      },
+      {
+        "repo": "Graphify-Labs/graphify",
+        "commits": 4,
+        "isUpstream": true,
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 162925
+      },
+      {
+        "repo": "Faisal-Fayaz/repropack-cli",
+        "commits": 2,
+        "isUpstream": false,
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "stars": 0
+      },
+      {
+        "repo": "debpalash/VoiceStudio",
+        "commits": 2,
+        "isUpstream": true,
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 130617
+      },
+      {
+        "repo": "makecindy/cindy",
+        "commits": 2,
+        "isUpstream": true,
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "stars": 11332
+      },
+      {
+        "repo": "Faisal-Fayaz/physics-lab",
+        "commits": 1,
+        "isUpstream": false,
+        "language": "C++",
+        "languageColor": "#f34b7d",
+        "stars": 0
+      },
+      {
+        "repo": "Faisal-Fayaz/llama-autotune",
+        "commits": 1,
+        "isUpstream": false,
+        "language": "C++",
+        "languageColor": "#f34b7d",
+        "stars": 2
+      },
+      {
+        "repo": "Faisal-Fayaz/codebase-xray",
+        "commits": 1,
+        "isUpstream": false,
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "stars": 0
+      },
+      {
+        "repo": "archestra-ai/OpenAPPA",
+        "commits": 1,
+        "isUpstream": true,
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "stars": 1695
+      }
+    ]
+  },
+  "externalContributed": [
+    {
+      "repo": "neovim/neovim",
+      "url": "https://github.com/neovim/neovim",
+      "description": "Vim-fork focused on extensibility and usability",
+      "stars": 104488,
+      "forks": 7382,
+      "language": "Vim Script",
+      "languageColor": "#199f4b"
+    },
+    {
+      "repo": "flathub/flathub",
+      "url": "https://github.com/flathub/flathub",
+      "description": "Issue tracker and new submissions",
+      "stars": 1587,
+      "forks": 4780,
+      "language": null,
+      "languageColor": null
+    },
+    {
+      "repo": "dapr/dapr",
+      "url": "https://github.com/dapr/dapr",
+      "description": "Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, actors and service invocation, with resiliency built in. A CNCF graduated project that runs on Kubernetes or self-hosted.",
+      "stars": 26254,
+      "forks": 2200,
+      "language": "Go",
+      "languageColor": "#00ADD8"
+    },
+    {
+      "repo": "huggingface/trl",
+      "url": "https://github.com/huggingface/trl",
+      "description": "Train transformer language models with reinforcement learning.",
+      "stars": 20049,
+      "forks": 3226,
+      "language": "Python",
+      "languageColor": "#3572A5"
+    },
+    {
+      "repo": "langfuse/langfuse",
+      "url": "https://github.com/langfuse/langfuse",
+      "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+      "stars": 38844,
+      "forks": 4504,
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
+    },
+    {
+      "repo": "sgl-project/sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+      "stars": 40031,
+      "forks": 11764,
+      "language": "Python",
+      "languageColor": "#3572A5"
+    },
+    {
+      "repo": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+      "stars": 123941,
+      "forks": 13913,
+      "language": "Python",
+      "languageColor": "#3572A5"
+    },
+    {
+      "repo": "omacom/omarchy",
+      "url": "https://github.com/omacom/omarchy",
+      "description": "Beautiful, Modern & Opinionated Linux",
+      "stars": 48775,
+      "forks": 6738,
+      "language": "Shell",
+      "languageColor": "#89e051"
+    },
+    {
+      "repo": "google/langextract",
+      "url": "https://github.com/google/langextract",
+      "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
+      "stars": 39744,
+      "forks": 2799,
+      "language": "Python",
+      "languageColor": "#3572A5"
+    },
+    {
+      "repo": "InsForge/InsForge",
+      "url": "https://github.com/InsForge/InsForge",
+      "description": "The all-in-one, open-source backend platform for agentic coding. InsForge gives your coding agent database, auth, storage, compute, hosting, and AI gateway to ship full-stack apps end-to-end.",
+      "stars": 13396,
+      "forks": 1261,
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
+    },
+    {
+      "repo": "usestrix/strix",
+      "url": "https://github.com/usestrix/strix",
+      "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+      "stars": 81242,
+      "forks": 9521,
+      "language": "Python",
+      "languageColor": "#3572A5"
+    },
+    {
+      "repo": "volcengine/OpenViking",
+      "url": "https://github.com/volcengine/OpenViking",
+      "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
+      "stars": 43877,
+      "forks": 3730,
+      "language": "Python",
+      "languageColor": "#3572A5"
+    },
+    {
+      "repo": "Natively-AI-assistant/natively-cluely-ai-assistant",
+      "url": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+      "description": "Natively: open-source real-time AI meeting assistant, interview copilot and note taker for Mac and Windows. No bot in the call. Free with your own API keys (BYOK) or local models. Best alternative to Cluely, Final Round AI, Interview Coder, Parakeet AI, LockedIn AI, Verve AI, Sensei AI, Granola, Otter, Fathom, Fireflies, Jamie, Krisp and Hedy AI.",
+      "stars": 3557,
+      "forks": 756,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a"
+    },
+    {
+      "repo": "manaflow-ai/cmux",
+      "url": "https://github.com/manaflow-ai/cmux",
+      "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
+      "stars": 29251,
+      "forks": 2770,
+      "language": "Swift",
+      "languageColor": "#F05138"
+    },
+    {
+      "repo": "MakazhanAlpamys/Soup",
+      "url": "https://github.com/MakazhanAlpamys/Soup",
+      "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
+      "stars": 11298,
+      "forks": 1872,
+      "language": "Python",
+      "languageColor": "#3572A5"
+    },
+    {
+      "repo": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 162925,
+      "forks": 15763,
+      "language": "Python",
+      "languageColor": "#3572A5"
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "stars": 130617,
+      "forks": 14741,
+      "language": "Python",
+      "languageColor": "#3572A5"
+    },
+    {
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 505017,
+      "forks": 120712,
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
+    },
+    {
+      "repo": "supabase/evals",
+      "url": "https://github.com/supabase/evals",
+      "description": "Evaluating agents across Supabase",
+      "stars": 159,
+      "forks": 36,
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
+    },
+    {
+      "repo": "Tencent/BrowserSkill",
+      "url": "https://github.com/Tencent/BrowserSkill",
+      "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
+      "stars": 11159,
+      "forks": 840,
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
+    },
+    {
+      "repo": "makecindy/cindy",
+      "url": "https://github.com/makecindy/cindy",
+      "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
+      "stars": 11332,
+      "forks": 1569,
+      "language": "TypeScript",
+      "languageColor": "#3178c6"
+    },
+    {
+      "repo": "google/artemis",
+      "url": "https://github.com/google/artemis",
+      "description": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.",
+      "stars": 19209,
+      "forks": 2191,
+      "language": "Python",
+      "languageColor": "#3572A5"
+    },
+    {
+      "repo": "archestra-ai/OpenAPPA",
+      "url": "https://github.com/archestra-ai/OpenAPPA",
+      "description": "Deterministic guardrails that don't break agents",
+      "stars": 1695,
+      "forks": 74,
+      "language": "Rust",
+      "languageColor": "#dea584"
+    },
+    {
+      "repo": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": "",
+      "stars": 30517,
+      "forks": 3047,
+      "language": "Python",
+      "languageColor": "#3572A5"
+    }
+  ],
+  "yearlyActivity": [
+    {
+      "year": 2022,
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0,
+      "createdRepos": 0,
+      "total": 0
+    },
+    {
+      "year": 2023,
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0,
+      "createdRepos": 0,
+      "total": 0
+    },
+    {
+      "year": 2024,
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0,
+      "createdRepos": 0,
+      "total": 0
+    },
+    {
+      "year": 2025,
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0,
+      "createdRepos": 1,
+      "total": 1
+    },
+    {
+      "year": 2026,
+      "commits": 932,
+      "prs": 312,
+      "issues": 222,
+      "reviews": 3,
+      "createdRepos": 0,
+      "total": 1469
+    }
+  ],
+  "calendar": {
+    "totalContributions": 1562,
+    "days": [
+      {
+        "date": "2025-12-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-07",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-07-08",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-09",
+        "count": 18,
+        "level": 1
+      },
+      {
+        "date": "2026-07-10",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-07-11",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-07-12",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-07-13",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-07-14",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-07-15",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-07-16",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-07-17",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-18",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-23",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-07-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-31",
+        "count": 9,
+        "level": 1
+      },
+      {
+        "date": "2026-08-01",
+        "count": 27,
+        "level": 2
+      },
+      {
+        "date": "2026-08-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-03",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-04",
+        "count": 26,
+        "level": 2
+      },
+      {
+        "date": "2026-08-05",
+        "count": 22,
+        "level": 1
+      },
+      {
+        "date": "2026-08-06",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-08-07",
+        "count": 42,
+        "level": 2
+      },
+      {
+        "date": "2026-08-08",
+        "count": 18,
+        "level": 1
+      },
+      {
+        "date": "2026-08-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-10",
+        "count": 30,
+        "level": 2
+      },
+      {
+        "date": "2026-08-11",
+        "count": 24,
+        "level": 2
+      },
+      {
+        "date": "2026-08-12",
+        "count": 8,
+        "level": 1
+      },
+      {
+        "date": "2026-08-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-14",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-08-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-16",
+        "count": 21,
+        "level": 1
+      },
+      {
+        "date": "2026-08-17",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-08-18",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-08-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-20",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-08-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-22",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-08-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-27",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-28",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-08-29",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-12",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-09-13",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-09-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-15",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-09-16",
+        "count": 12,
+        "level": 1
+      },
+      {
+        "date": "2026-09-17",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-09-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-19",
+        "count": 47,
+        "level": 3
+      },
+      {
+        "date": "2026-09-20",
+        "count": 24,
+        "level": 2
+      },
+      {
+        "date": "2026-09-21",
+        "count": 18,
+        "level": 1
+      },
+      {
+        "date": "2026-09-22",
+        "count": 35,
+        "level": 2
+      },
+      {
+        "date": "2026-09-23",
+        "count": 19,
+        "level": 1
+      },
+      {
+        "date": "2026-09-24",
+        "count": 13,
+        "level": 1
+      },
+      {
+        "date": "2026-09-25",
+        "count": 57,
+        "level": 3
+      },
+      {
+        "date": "2026-09-26",
+        "count": 64,
+        "level": 3
+      },
+      {
+        "date": "2026-09-27",
+        "count": 29,
+        "level": 2
+      },
+      {
+        "date": "2026-09-28",
+        "count": 51,
+        "level": 3
+      },
+      {
+        "date": "2026-09-29",
+        "count": 34,
+        "level": 2
+      },
+      {
+        "date": "2026-09-30",
+        "count": 66,
+        "level": 3
+      },
+      {
+        "date": "2026-10-01",
+        "count": 32,
+        "level": 2
+      },
+      {
+        "date": "2026-10-02",
+        "count": 9,
+        "level": 1
+      },
+      {
+        "date": "2026-10-03",
+        "count": 27,
+        "level": 2
+      },
+      {
+        "date": "2026-10-04",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-10-05",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-10-06",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-10-07",
+        "count": 17,
+        "level": 1
+      },
+      {
+        "date": "2026-10-08",
+        "count": 14,
+        "level": 1
+      },
+      {
+        "date": "2026-10-09",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-10-10",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-10-11",
+        "count": 37,
+        "level": 2
+      },
+      {
+        "date": "2026-10-12",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-10-13",
+        "count": 24,
+        "level": 2
+      },
+      {
+        "date": "2026-10-14",
+        "count": 14,
+        "level": 1
+      },
+      {
+        "date": "2026-10-15",
+        "count": 34,
+        "level": 2
+      },
+      {
+        "date": "2026-10-16",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-10-17",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-10-18",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-10-19",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-10-20",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-10-21",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-10-22",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-10-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-24",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-10-25",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-10-26",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-10-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-28",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-10-29",
+        "count": 8,
+        "level": 1
+      },
+      {
+        "date": "2026-10-30",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-10-31",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-03",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-11-04",
+        "count": 15,
+        "level": 1
+      },
+      {
+        "date": "2026-11-05",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-11-06",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-11-07",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-08",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-11-09",
+        "count": 12,
+        "level": 1
+      },
+      {
+        "date": "2026-11-10",
+        "count": 11,
+        "level": 1
+      },
+      {
+        "date": "2026-11-11",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-11-12",
+        "count": 90,
+        "level": 4
+      },
+      {
+        "date": "2026-11-13",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-11-14",
+        "count": 26,
+        "level": 2
+      },
+      {
+        "date": "2026-11-15",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-16",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-17",
+        "count": 18,
+        "level": 1
+      },
+      {
+        "date": "2026-11-18",
+        "count": 63,
+        "level": 3
+      },
+      {
+        "date": "2026-11-19",
+        "count": 17,
+        "level": 1
+      },
+      {
+        "date": "2026-11-20",
+        "count": 41,
+        "level": 2
+      },
+      {
+        "date": "2026-11-21",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-22",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-23",
+        "count": 14,
+        "level": 1
+      },
+      {
+        "date": "2026-11-24",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-11-25",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-11-26",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-11-27",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-28",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-30",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-12-01",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-12-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-03",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-04",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-05",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-06",
+        "count": 11,
+        "level": 1
+      },
+      {
+        "date": "2026-12-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-08",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-12",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-12-13",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-14",
+        "count": 16,
+        "level": 1
+      },
+      {
+        "date": "2026-12-15",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-16",
+        "count": 18,
+        "level": 1
+      },
+      {
+        "date": "2026-12-17",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-12-18",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-12-19",
+        "count": 22,
+        "level": 1
+      },
+      {
+        "date": "2026-12-20",
+        "count": 1,
+        "level": 1
+      }
+    ]
+  },
+  "oss": {
+    "mergedUpstreamCount": 41,
+    "openUpstreamCount": 14,
+    "selfMergedExcludedCount": 235,
+    "selfOpenExcludedCount": 0,
+    "mergedAdditions": 12664,
+    "mergedDeletions": 526,
+    "mergedFilesChanged": 190,
+    "repos": [
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "url": "https://github.com/MakazhanAlpamys/Soup",
+        "stars": 11298,
+        "forks": 1872,
+        "language": "Python",
+        "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
+        "mergedCount": 38,
+        "openCount": 1
+      },
+      {
+        "repo": "makecindy/cindy",
+        "url": "https://github.com/makecindy/cindy",
+        "stars": 11332,
+        "forks": 1569,
+        "language": "TypeScript",
+        "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
+        "mergedCount": 1,
+        "openCount": 0
+      },
+      {
+        "repo": "Tencent/BrowserSkill",
+        "url": "https://github.com/Tencent/BrowserSkill",
+        "stars": 11159,
+        "forks": 840,
+        "language": "TypeScript",
+        "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
+        "mergedCount": 1,
+        "openCount": 0
+      },
+      {
+        "repo": "archestra-ai/OpenAPPA",
+        "url": "https://github.com/archestra-ai/OpenAPPA",
+        "stars": 1695,
+        "forks": 74,
+        "language": "Rust",
+        "description": "Deterministic guardrails that don't break agents",
+        "mergedCount": 1,
+        "openCount": 0
+      },
+      {
+        "repo": "usestrix/strix",
+        "url": "https://github.com/usestrix/strix",
+        "stars": 81242,
+        "forks": 9521,
+        "language": "Python",
+        "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+        "mergedCount": 0,
+        "openCount": 2
+      },
+      {
+        "repo": "google/langextract",
+        "url": "https://github.com/google/langextract",
+        "stars": 39744,
+        "forks": 2799,
+        "language": "Python",
+        "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
+        "mergedCount": 0,
+        "openCount": 2
+      },
+      {
+        "repo": "browser-use/browser-use",
+        "url": "https://github.com/browser-use/browser-use",
+        "stars": 123941,
+        "forks": 13913,
+        "language": "Python",
+        "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+        "mergedCount": 0,
+        "openCount": 1
+      },
+      {
+        "repo": "omacom/omarchy",
+        "url": "https://github.com/omacom/omarchy",
+        "stars": 48775,
+        "forks": 6738,
+        "language": "Shell",
+        "description": "Beautiful, Modern & Opinionated Linux",
+        "mergedCount": 0,
+        "openCount": 1
+      },
+      {
+        "repo": "volcengine/OpenViking",
+        "url": "https://github.com/volcengine/OpenViking",
+        "stars": 43877,
+        "forks": 3730,
+        "language": "Python",
+        "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
+        "mergedCount": 0,
+        "openCount": 1
+      },
+      {
+        "repo": "sgl-project/sglang",
+        "url": "https://github.com/sgl-project/sglang",
+        "stars": 40031,
+        "forks": 11764,
+        "language": "Python",
+        "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+        "mergedCount": 0,
+        "openCount": 1
+      },
+      {
+        "repo": "manaflow-ai/cmux",
+        "url": "https://github.com/manaflow-ai/cmux",
+        "stars": 29251,
+        "forks": 2770,
+        "language": "Swift",
+        "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
+        "mergedCount": 0,
+        "openCount": 1
+      },
+      {
+        "repo": "dapr/dapr",
+        "url": "https://github.com/dapr/dapr",
+        "stars": 26254,
+        "forks": 2200,
+        "language": "Go",
+        "description": "Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, actors and service invocation, with resiliency built in. A CNCF graduated project that runs on Kubernetes or self-hosted.",
+        "mergedCount": 0,
+        "openCount": 1
+      },
+      {
+        "repo": "google/artemis",
+        "url": "https://github.com/google/artemis",
+        "stars": 19209,
+        "forks": 2191,
+        "language": "Python",
+        "description": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.",
+        "mergedCount": 0,
+        "openCount": 1
+      },
+      {
+        "repo": "InsForge/InsForge",
+        "url": "https://github.com/InsForge/InsForge",
+        "stars": 13396,
+        "forks": 1261,
+        "language": "TypeScript",
+        "description": "The all-in-one, open-source backend platform for agentic coding. InsForge gives your coding agent database, auth, storage, compute, hosting, and AI gateway to ship full-stack apps end-to-end.",
+        "mergedCount": 0,
+        "openCount": 1
+      },
+      {
+        "repo": "supabase/evals",
+        "url": "https://github.com/supabase/evals",
+        "stars": 159,
+        "forks": 36,
+        "language": "TypeScript",
+        "description": "Evaluating agents across Supabase",
+        "mergedCount": 0,
+        "openCount": 1
+      }
+    ],
+    "merged": [
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 3565,
+        "title": "docs(loop): align three statements with the code (#3533)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/3565",
+        "createdAt": "2026-12-01",
+        "mergedAt": "2026-12-05",
+        "additions": 35,
+        "deletions": 3,
+        "changedFiles": 3
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 3455,
+        "title": "feat(kernels): fused NF4 dequantise-multiply candidate and harness cells (#842)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/3455",
+        "createdAt": "2026-11-28",
+        "mergedAt": "2026-12-01",
+        "additions": 723,
+        "deletions": 20,
+        "changedFiles": 8
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 3537,
+        "title": "test(fast-lora): arm the MLP grad_x addition order above layer 0 (Refs #792)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/3537",
+        "createdAt": "2026-11-30",
+        "mergedAt": "2026-11-30",
+        "additions": 361,
+        "deletions": 3,
+        "changedFiles": 1
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 3527,
+        "title": "fix(serve): accept either KV-cache spelling in MoE routing (#3519)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/3527",
+        "createdAt": "2026-11-30",
+        "mergedAt": "2026-11-30",
+        "additions": 291,
+        "deletions": 19,
+        "changedFiles": 3
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 3385,
+        "title": "fix(minillm): accept the renamed cache parameter in the rollout probe (#3381)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/3385",
+        "createdAt": "2026-11-26",
+        "mergedAt": "2026-11-27",
+        "additions": 152,
+        "deletions": 15,
+        "changedFiles": 4
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 3350,
+        "title": "fix(advise): retry the Windows history lock instead of writing unlocked (#2569)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/3350",
+        "createdAt": "2026-11-25",
+        "mergedAt": "2026-11-26",
+        "additions": 121,
+        "deletions": 10,
+        "changedFiles": 3
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 3330,
+        "title": "fix(config): refuse use_ring_attention at config load (#2044)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/3330",
+        "createdAt": "2026-11-25",
+        "mergedAt": "2026-11-25",
+        "additions": 190,
+        "deletions": 28,
+        "changedFiles": 11
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 3232,
+        "title": "fix(loop): cap a training-only failure streak at the persisted limit (#3221)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/3232",
+        "createdAt": "2026-11-23",
+        "mergedAt": "2026-11-24",
+        "additions": 61,
+        "deletions": 0,
+        "changedFiles": 3
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 3231,
+        "title": "fix(loop): stabilize the unreadable-dataset fingerprint key (#3222)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/3231",
+        "createdAt": "2026-11-23",
+        "mergedAt": "2026-11-24",
+        "additions": 57,
+        "deletions": 0,
+        "changedFiles": 3
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 3206,
+        "title": "fix(harness): capture the idle clock before the STEP 13 sweeps (#3205)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/3206",
+        "createdAt": "2026-11-23",
+        "mergedAt": "2026-11-24",
+        "additions": 48,
+        "deletions": 3,
+        "changedFiles": 4
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 3048,
+        "title": "test(harness): publish fixtureshape.py CUDA window reconstruction (#379)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/3048",
+        "createdAt": "2026-11-18",
+        "mergedAt": "2026-11-24",
+        "additions": 595,
+        "deletions": 0,
+        "changedFiles": 3
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 2961,
+        "title": "test(harness): publish STEP 13 numerics reconstruction harnesses (#379)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/2961",
+        "createdAt": "2026-11-17",
+        "mergedAt": "2026-11-22",
+        "additions": 1543,
+        "deletions": 0,
+        "changedFiles": 5
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 3009,
+        "title": "test(fast-lora): add the #792 bf16 cause-work arms and trace",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/3009",
+        "createdAt": "2026-11-18",
+        "mergedAt": "2026-11-21",
+        "additions": 271,
+        "deletions": 11,
+        "changedFiles": 1
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 3052,
+        "title": "fix(vram): price fp32 weights for an auto fp16 pick on a bf16 card (#3044)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/3052",
+        "createdAt": "2026-11-18",
+        "mergedAt": "2026-11-19",
+        "additions": 242,
+        "deletions": 1,
+        "changedFiles": 3
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 3051,
+        "title": "fix(loop): fingerprint large and unreadable datasets so failures are held (#3043)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/3051",
+        "createdAt": "2026-11-18",
+        "mergedAt": "2026-11-19",
+        "additions": 156,
+        "deletions": 13,
+        "changedFiles": 4
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 2922,
+        "title": "test(fast-lora): the #792 cause harness, one arm per candidate operation",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/2922",
+        "createdAt": "2026-11-16",
+        "mergedAt": "2026-11-17",
+        "additions": 339,
+        "deletions": 0,
+        "changedFiles": 1
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 2383,
+        "title": "fix(fast-lora): keep LoRA input dtype at the 4-bit boundary",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/2383",
+        "createdAt": "2026-10-31",
+        "mergedAt": "2026-11-15",
+        "additions": 665,
+        "deletions": 58,
+        "changedFiles": 5
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 2788,
+        "title": "fix(bench): refuse a count below 1 before the model loads",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/2788",
+        "createdAt": "2026-11-12",
+        "mergedAt": "2026-11-14",
+        "additions": 144,
+        "deletions": 1,
+        "changedFiles": 4
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 2787,
+        "title": "fix(chat): refuse a --max-tokens count below 1 before loading",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/2787",
+        "createdAt": "2026-11-12",
+        "mergedAt": "2026-11-14",
+        "additions": 91,
+        "deletions": 2,
+        "changedFiles": 5
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 2748,
+        "title": "fix(audit): an int past the double range is not a number",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/2748",
+        "createdAt": "2026-11-12",
+        "mergedAt": "2026-11-12",
+        "additions": 162,
+        "deletions": 0,
+        "changedFiles": 3
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 2743,
+        "title": "fix(eval): resolve the run id for eval benchmark and custom",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/2743",
+        "createdAt": "2026-11-12",
+        "mergedAt": "2026-11-12",
+        "additions": 273,
+        "deletions": 13,
+        "changedFiles": 4
+      },
+      {
+        "repo": "makecindy/cindy",
+        "repoUrl": "https://github.com/makecindy/cindy",
+        "number": 7228,
+        "title": "fix(themes): clarify One Dark Pro sidebar selection",
+        "url": "https://github.com/makecindy/cindy/pull/7228",
+        "createdAt": "2026-10-26",
+        "mergedAt": "2026-11-12",
+        "additions": 156,
+        "deletions": 1,
+        "changedFiles": 6
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 2546,
+        "title": "fix(fast-lora): keep the SwiGLU LoRA dX add in fp32",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/2546",
+        "createdAt": "2026-11-06",
+        "mergedAt": "2026-11-07",
+        "additions": 56,
+        "deletions": 4,
+        "changedFiles": 3
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 2342,
+        "title": "fix(ci): run the unlisted MLX tests in mlx-smoke",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/2342",
+        "createdAt": "2026-10-29",
+        "mergedAt": "2026-10-30",
+        "additions": 141,
+        "deletions": 16,
+        "changedFiles": 2
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 2328,
+        "title": "test(fast-lora): cover NF4 streaming and the o_proj benchmark (#839)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/2328",
+        "createdAt": "2026-10-29",
+        "mergedAt": "2026-10-30",
+        "additions": 433,
+        "deletions": 43,
+        "changedFiles": 1
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 2188,
+        "title": "test(fast-lora): rewrite the three #792 CUDA rows against the 2x float64 rule (Refs #792)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/2188",
+        "createdAt": "2026-10-26",
+        "mergedAt": "2026-10-28",
+        "additions": 713,
+        "deletions": 25,
+        "changedFiles": 1
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 2185,
+        "title": "fix(eval): refuse an unparseable quant-check --tasks file with usage error 3",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/2185",
+        "createdAt": "2026-10-26",
+        "mergedAt": "2026-10-28",
+        "additions": 435,
+        "deletions": 12,
+        "changedFiles": 5
+      },
+      {
+        "repo": "Tencent/BrowserSkill",
+        "repoUrl": "https://github.com/Tencent/BrowserSkill",
+        "number": 487,
+        "title": "Name recurring failure modes for agents (issue #465)",
+        "url": "https://github.com/Tencent/BrowserSkill/pull/487",
+        "createdAt": "2026-10-24",
+        "mergedAt": "2026-10-27",
+        "additions": 757,
+        "deletions": 53,
+        "changedFiles": 17
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 1756,
+        "title": "fix(eval): do not credit a JSON number as a boolean in tool-call scoring (#1755)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/1756",
+        "createdAt": "2026-10-09",
+        "mergedAt": "2026-10-19",
+        "additions": 462,
+        "deletions": 2,
+        "changedFiles": 4
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 1770,
+        "title": "feat(mcp): expose call_tool for callers that skip the MCP server (#1761)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/1770",
+        "createdAt": "2026-10-10",
+        "mergedAt": "2026-10-18",
+        "additions": 546,
+        "deletions": 18,
+        "changedFiles": 5
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 1728,
+        "title": "perf(quest): reuse the held base identity on a v1 resume (#1199)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/1728",
+        "createdAt": "2026-10-08",
+        "mergedAt": "2026-10-09",
+        "additions": 614,
+        "deletions": 4,
+        "changedFiles": 6
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 1716,
+        "title": "fix(config): refuse use_liger / use_flash_attn under stream_layers (#1692)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/1716",
+        "createdAt": "2026-10-07",
+        "mergedAt": "2026-10-08",
+        "additions": 279,
+        "deletions": 1,
+        "changedFiles": 4
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 1307,
+        "title": "fix(ui): open and print a login URL that carries the auth token (#1194)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/1307",
+        "createdAt": "2026-09-26",
+        "mergedAt": "2026-10-07",
+        "additions": 93,
+        "deletions": 13,
+        "changedFiles": 8
+      },
+      {
+        "repo": "archestra-ai/OpenAPPA",
+        "repoUrl": "https://github.com/archestra-ai/OpenAPPA",
+        "number": 571,
+        "title": "ci: run battery readiness checks and fix stale docs",
+        "url": "https://github.com/archestra-ai/OpenAPPA/pull/571",
+        "createdAt": "2026-10-01",
+        "mergedAt": "2026-10-05",
+        "additions": 12,
+        "deletions": 3,
+        "changedFiles": 4
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 592,
+        "title": "fix(export): require explicit AWQ calibration data",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/592",
+        "createdAt": "2026-08-29",
+        "mergedAt": "2026-09-12",
+        "additions": 292,
+        "deletions": 50,
+        "changedFiles": 5
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 588,
+        "title": "fix(train): make FSDP QLoRA dtype-compatible",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/588",
+        "createdAt": "2026-08-28",
+        "mergedAt": "2026-08-28",
+        "additions": 414,
+        "deletions": 18,
+        "changedFiles": 9
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 466,
+        "title": "feat(data): add provider sampling to best-of-n",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/466",
+        "createdAt": "2026-08-20",
+        "mergedAt": "2026-08-22",
+        "additions": 369,
+        "deletions": 37,
+        "changedFiles": 6
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 437,
+        "title": "test(stream): pin non-LoRA meta guard scope",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/437",
+        "createdAt": "2026-08-17",
+        "mergedAt": "2026-08-17",
+        "additions": 17,
+        "deletions": 0,
+        "changedFiles": 1
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 435,
+        "title": "fix(stream): verify adapter materialization",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/435",
+        "createdAt": "2026-08-17",
+        "mergedAt": "2026-08-17",
+        "additions": 176,
+        "deletions": 0,
+        "changedFiles": 4
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 432,
+        "title": "feat: add DeepSeek V4 Flash GRPO recipe",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/432",
+        "createdAt": "2026-08-16",
+        "mergedAt": "2026-08-16",
+        "additions": 93,
+        "deletions": 13,
+        "changedFiles": 9
+      },
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 422,
+        "title": "feat: add Qwen3.5 4B pretrain recipe",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/422",
+        "createdAt": "2026-08-16",
+        "mergedAt": "2026-08-16",
+        "additions": 86,
+        "deletions": 13,
+        "changedFiles": 9
+      }
+    ],
+    "inReview": [
+      {
+        "repo": "MakazhanAlpamys/Soup",
+        "repoUrl": "https://github.com/MakazhanAlpamys/Soup",
+        "number": 3701,
+        "title": "fix(guards): refuse the cache spelling at MoD, packed LoRA and MBR (Refs #3664)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/3701",
+        "createdAt": "2026-12-06",
+        "mergedAt": null,
+        "additions": 109,
+        "deletions": 4,
+        "changedFiles": 5
+      },
+      {
+        "repo": "volcengine/OpenViking",
+        "repoUrl": "https://github.com/volcengine/OpenViking",
+        "number": 8420,
+        "title": "fix(storage): align index consistency with namespace indexability",
+        "url": "https://github.com/volcengine/OpenViking/pull/8420",
+        "createdAt": "2026-11-25",
+        "mergedAt": null,
+        "additions": 43,
+        "deletions": 0,
+        "changedFiles": 2
+      },
+      {
+        "repo": "browser-use/browser-use",
+        "repoUrl": "https://github.com/browser-use/browser-use",
+        "number": 6515,
+        "title": "fix(mcp): bound retained browser_exec cell output to prevent memory growth",
+        "url": "https://github.com/browser-use/browser-use/pull/6515",
+        "createdAt": "2026-11-23",
+        "mergedAt": null,
+        "additions": 112,
+        "deletions": 15,
+        "changedFiles": 2
+      },
+      {
+        "repo": "usestrix/strix",
+        "repoUrl": "https://github.com/usestrix/strix",
+        "number": 1807,
+        "title": "fix(config): allow non-strict tool schemas for custom LLM gateways",
+        "url": "https://github.com/usestrix/strix/pull/1807",
+        "createdAt": "2026-11-23",
+        "mergedAt": null,
+        "additions": 59,
+        "deletions": 3,
+        "changedFiles": 4
+      },
+      {
+        "repo": "usestrix/strix",
+        "repoUrl": "https://github.com/usestrix/strix",
+        "number": 1806,
+        "title": "fix(reporting): align http_exchange_ids docs with unverified-storage behavior",
+        "url": "https://github.com/usestrix/strix/pull/1806",
+        "createdAt": "2026-11-23",
+        "mergedAt": null,
+        "additions": 7,
+        "deletions": 5,
+        "changedFiles": 1
+      },
+      {
+        "repo": "google/langextract",
+        "repoUrl": "https://github.com/google/langextract",
+        "number": 624,
+        "title": "docs: add llms.txt for LLM-friendly project overview",
+        "url": "https://github.com/google/langextract/pull/624",
+        "createdAt": "2026-11-23",
+        "mergedAt": null,
+        "additions": 31,
+        "deletions": 0,
+        "changedFiles": 1
+      },
+      {
+        "repo": "google/langextract",
+        "repoUrl": "https://github.com/google/langextract",
+        "number": 623,
+        "title": "fix(prompting): reject negative context_window_chars in ContextAwarePromptBuilder",
+        "url": "https://github.com/google/langextract/pull/623",
+        "createdAt": "2026-11-23",
+        "mergedAt": null,
+        "additions": 28,
+        "deletions": 1,
+        "changedFiles": 2
+      },
+      {
+        "repo": "sgl-project/sglang",
+        "repoUrl": "https://github.com/sgl-project/sglang",
+        "number": 46398,
+        "title": "[Fix] sgl-router: set TCP_NODELAY on accepted client connections",
+        "url": "https://github.com/sgl-project/sglang/pull/46398",
+        "createdAt": "2026-10-25",
+        "mergedAt": null,
+        "additions": 65,
+        "deletions": 0,
+        "changedFiles": 1
+      },
+      {
+        "repo": "InsForge/InsForge",
+        "repoUrl": "https://github.com/InsForge/InsForge",
+        "number": 2133,
+        "title": "docs(config-as-code): document the storage.max_file_size_mb range",
+        "url": "https://github.com/InsForge/InsForge/pull/2133",
+        "createdAt": "2026-10-19",
+        "mergedAt": null,
+        "additions": 8,
+        "deletions": 0,
+        "changedFiles": 4
+      },
+      {
+        "repo": "dapr/dapr",
+        "repoUrl": "https://github.com/dapr/dapr",
+        "number": 10834,
+        "title": "fix(pubsub): make DeliverBulk empty status fallthru consistent with Deliver",
+        "url": "https://github.com/dapr/dapr/pull/10834",
+        "createdAt": "2026-10-17",
+        "mergedAt": null,
+        "additions": 4,
+        "deletions": 4,
+        "changedFiles": 1
+      },
+      {
+        "repo": "manaflow-ai/cmux",
+        "repoUrl": "https://github.com/manaflow-ai/cmux",
+        "number": 17564,
+        "title": "cmux-tui: report end of input on a terminal that went away",
+        "url": "https://github.com/manaflow-ai/cmux/pull/17564",
+        "createdAt": "2026-10-06",
+        "mergedAt": null,
+        "additions": 414,
+        "deletions": 9,
+        "changedFiles": 6
+      },
+      {
+        "repo": "omacom/omarchy",
+        "repoUrl": "https://github.com/omacom/omarchy",
+        "number": 14140,
+        "title": "Replace browser color.json with a single rename",
+        "url": "https://github.com/omacom/omarchy/pull/14140",
+        "createdAt": "2026-10-03",
+        "mergedAt": null,
+        "additions": 202,
+        "deletions": 20,
+        "changedFiles": 4
+      },
+      {
+        "repo": "google/artemis",
+        "repoUrl": "https://github.com/google/artemis",
+        "number": 111,
+        "title": "fix(console): treat string \"false\" as not stop-all on /api/stop",
+        "url": "https://github.com/google/artemis/pull/111",
+        "createdAt": "2026-09-15",
+        "mergedAt": null,
+        "additions": 121,
+        "deletions": 1,
+        "changedFiles": 3
+      },
+      {
+        "repo": "supabase/evals",
+        "repoUrl": "https://github.com/supabase/evals",
+        "number": 210,
+        "title": "fix(core): normalize Claude Code Agent tool",
+        "url": "https://github.com/supabase/evals/pull/210",
+        "createdAt": "2026-08-16",
+        "mergedAt": null,
+        "additions": 37,
+        "deletions": 0,
+        "changedFiles": 2
+      }
+    ]
+  },
+  "packages": [
+    {
+      "registry": "PyPI",
+      "name": "sidekick-agent",
+      "repo": "sidekick",
+      "version": "0.45.1",
+      "summary": "Local-first terminal companion agent (Ollama-powered)",
+      "url": "https://pypi.org/project/sidekick-agent/",
+      "latestReleaseDate": "2026-12-06",
+      "releaseCount": 46,
+      "downloadsLastMonth": null
+    },
+    {
+      "registry": "PyPI",
+      "name": "quantprobe-llm",
+      "repo": "quantprobe",
+      "version": "0.3.1",
+      "summary": "Mechanistic fault localization, calibration-shift auditing, and surgical mixed-precision repair for quantized neural networks.",
+      "url": "https://pypi.org/project/quantprobe-llm/",
+      "latestReleaseDate": "2026-12-16",
+      "releaseCount": 2,
+      "downloadsLastMonth": null
+    },
+    {
+      "registry": "npm",
+      "name": "tooldrift",
+      "repo": "tooldrift",
+      "version": "0.6.0",
+      "summary": "Semantic drift reports for MCP tool surfaces: snapshot two versions of a server's tools/list and see what changed — and why it matters.",
+      "url": "https://www.npmjs.com/package/tooldrift",
+      "latestReleaseDate": "2026-12-17",
+      "releaseCount": 7,
+      "downloadsLastMonth": 1258
+    },
+    {
+      "registry": "npm",
+      "name": "blackbox-agent",
+      "repo": "blackbox",
+      "version": "0.6.1",
+      "summary": "Flight recorder and counterfactual replay harness for AI agents: record MCP calls, LLM traffic, and workspace mutations into tamper-evident cassettes, then replay offline, fork live, audit taint lineage, and diff interventions.",
+      "url": "https://www.npmjs.com/package/blackbox-agent",
+      "latestReleaseDate": "2026-12-20",
+      "releaseCount": 8,
+      "downloadsLastMonth": 1218
+    },
+    {
+      "registry": "npm",
+      "name": "gatewall",
+      "repo": "toolwall",
+      "version": "0.1.0",
+      "summary": "Policy firewall for AI agent tool calls: argument-level gating, replayable policy, and credential brokering for MCP servers and agent hooks",
+      "url": "https://www.npmjs.com/package/gatewall",
+      "latestReleaseDate": "2026-10-11",
+      "releaseCount": 2,
+      "downloadsLastMonth": 78
+    },
+    {
+      "registry": "npm",
+      "name": "repropack-cli",
+      "repo": "repropack-cli",
+      "version": "0.4.1",
+      "summary": "Run a command and capture the details needed for a reproducible bug report.",
+      "url": "https://www.npmjs.com/package/repropack-cli",
+      "latestReleaseDate": "2026-08-14",
+      "releaseCount": 2,
+      "downloadsLastMonth": 59
+    }
+  ],
+  "ci": [
+    {
+      "repo": "sidekick",
+      "workflow": "ci",
+      "conclusion": "success",
+      "updatedAt": "2026-12-06",
+      "runUrl": "https://github.com/Faisal-Fayaz/sidekick/actions/runs/47665933051",
+      "tests": 2159
+    },
+    {
+      "repo": "blackbox",
+      "workflow": "CI",
+      "conclusion": "success",
+      "updatedAt": "2026-12-20",
+      "runUrl": "https://github.com/Faisal-Fayaz/blackbox/actions/runs/50588524672",
+      "tests": null
+    },
+    {
+      "repo": "toolwall",
+      "workflow": "CI",
+      "conclusion": "success",
+      "updatedAt": "2026-12-19",
+      "runUrl": "https://github.com/Faisal-Fayaz/toolwall/actions/runs/50468934899",
+      "tests": null
+    },
+    {
+      "repo": "tooldrift",
+      "workflow": "ci",
+      "conclusion": "success",
+      "updatedAt": "2026-12-19",
+      "runUrl": "https://github.com/Faisal-Fayaz/tooldrift/actions/runs/50467010647",
+      "tests": null
+    },
+    {
+      "repo": "canary",
+      "workflow": "CI",
+      "conclusion": "success",
+      "updatedAt": "2026-12-19",
+      "runUrl": "https://github.com/Faisal-Fayaz/canary/actions/runs/50467007115",
+      "tests": null
+    },
+    {
+      "repo": "quantprobe",
+      "workflow": "CI",
+      "conclusion": "success",
+      "updatedAt": "2026-12-16",
+      "runUrl": "https://github.com/Faisal-Fayaz/quantprobe/actions/runs/49812782630",
+      "tests": null
+    }
+  ]
+}

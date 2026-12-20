@@ -22,3 +22,12 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local deployment metadata, alternate builds, and data credentials
+.vercel/
+standalone/
+.env
+.env.*
+.astro/
+.lighthouseci/
+src/assets/shots-raw/
